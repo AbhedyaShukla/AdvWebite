@@ -1,0 +1,18 @@
+# Placeholder Images
+
+This directory should contain actual images. Current placeholders are rendered via CSS initials.
+
+## Required Images:
+- `advocate-placeholder.jpg` — Professional photograph of the principal advocate
+- `team-placeholder-1.jpg` — Team member 1
+- `team-placeholder-2.jpg` — Team member 2
+- `team-placeholder-3.jpg` — Team member 3
+- `team-placeholder-4.jpg` — Team member 4
+
+## Recommended Specifications:
+- Format: JPEG or WebP
+- Dimensions: 400x500px (portrait)
+- File size: Under 200KB (optimized)
+- Style: Formal professional photograph
+
+Note: The website currently uses CSS-based initial avatars as placeholders. Replace with actual photographs when available. Use the Next.js `<Image>` component for optimized loading.
