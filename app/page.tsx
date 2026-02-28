@@ -10,6 +10,20 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="bg-gradient-to-b from-navy-50 to-white section-padding">
         <div className="section-container">
+          {/* Mobile Photo - shown above text on small screens */}
+          <div className="flex justify-center mb-8 lg:hidden">
+            <div className="w-48 h-60 sm:w-56 sm:h-72 rounded-lg overflow-hidden shadow-lg border border-navy-200">
+              <Image
+                src="/images/advocate-amlaan-kumar-singh.jpeg"
+                alt={advocate.name}
+                width={288}
+                height={384}
+                className="w-full h-full object-cover object-top"
+                priority
+              />
+            </div>
+          </div>
+
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
             {/* Profile Info */}
             <div className="lg:col-span-2">
@@ -60,7 +74,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Advocate Photo */}
+            {/* Desktop Photo - shown to the side on large screens */}
             <div className="hidden lg:flex justify-center">
               <div className="w-72 h-96 rounded-lg overflow-hidden shadow-lg border border-navy-200">
                 <Image
